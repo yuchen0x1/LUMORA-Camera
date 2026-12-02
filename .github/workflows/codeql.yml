@@ -49,6 +49,6 @@ jobs:
       - name: Compile Kotlin and Java for analysis
         if: matrix.language == 'java-kotlin'
         run: bash gradlew --no-daemon --no-build-cache --rerun-tasks --max-workers=2 -Dorg.gradle.jvmargs=-Xmx3g :app:assembleDebug
-      - uses: github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4
+      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4
         with:
           category: /language:${{ matrix.language }}
