@@ -60,6 +60,6 @@ Debug 安装包位于 `app/build/outputs/apk/debug/app-debug.apk`；本地 Relea
 
 ## 验证资料
 
-[2.1.6 历史交付报告](docs/EVOLUTION-2.1.6.md) · [新版构图设置真实截图](docs/screenshots/v2.1.6-grid-settings-api29.png) · [验收与性能报告](docs/TEST_REPORT.md) · [历史仪器测试明细](docs/verification/device-results.json) · [实现与数据流](docs/ARCHITECTURE.md) · [版本记录](CHANGELOG.md)
+[2.1.6 历史交付报告](docs/EVOLUTION-2.1.6.md) · [新版构图设置真实截图](docs/screenshots/v2.1.6-grid-settings-api29.png) · [验收与性能报告](docs/TEST_REPORT.md) · [历史仪器测试明细](docs/verification/device-results.jsonon) · [实现与数据流](docs/ARCHITECTURE.md) · [版本记录](CHANGELOG.md)
 
 成像诊断可在作品中查看，也可通过 `adb logcat -s LumoraCapture` 读取。作品编辑导出为 JPEG；RAW / DNG 模式独立保存原图。模拟器验证与实体设备验收范围详见报告。
